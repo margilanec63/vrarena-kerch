@@ -1,0 +1,1839 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VR АРЕНА Керчь — Арена виртуальной реальности 180 м² | ул. Ленина, 37Д</title>
+  <meta
+    name="description"
+    content="Крупнейший развлекательный центр виртуальной реальности в Керчи: VR-арена 180 м² (Warpoint до 10, Warstation до 15 человек), 10 VR-квестов, VR ROOM, VR 360 и Lounge-зона для праздников."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VR АРЕНА Керчь — Арена виртуальной реальности 180 м²" />
+  <meta
+    property="og:description"
+    content="Командные игры на VR-арене 180 м² (Warpoint до 10, Warstation до 15 человек), 10 VR-квестов, VR ROOM, VR 360 и Lounge-зона для праздников."
+  />
+  <meta property="og:image" content="assets/hero-tactical.jpg" />
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#hero-title" class="skip-link visually-hidden">Перейти к основному контенту</a>
+
+  <header class="site-header">
+    <div class="container">
+      <div class="header-bar">
+        <a href="#top" class="logo" aria-label="VR АРЕНА Керчь — на главную">
+          <span class="logo-frame">
+            <img src="assets/logo.jpg" alt="Логотип VR АРЕНА Керчь" class="logo-img" width="64" height="64" />
+          </span>
+          <span class="logo-text">
+            <span class="logo-title"><span class="split-vr-red">V</span><span class="split-vr-blue">R</span> Арена</span>
+            <span class="logo-city">Керчь • ул. Ленина, 37Д</span>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Основная">
+          <a href="#zones">Зоны</a>
+          <a href="#games">Игры</a>
+          <a href="#pricing">Цены</a>
+          <a href="#class-promo">Классам</a>
+          <a href="#events">Праздники</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="tel:+79784630523" class="header-phone">
+            <strong>+7 (978) 463-05-23</strong>
+            <span>Ежедневно с 12:00</span>
+          </a>
+          <button
+            type="button"
+            class="btn btn--primary btn--sm"
+            data-open-booking="Открытая игра (VR-Арена) — 800 ₽"
+            aria-label="Забронировать игру в шапке сайта"
+          >
+            Забронировать
+          </button>
+          <button
+            type="button"
+            class="burger-btn"
+            id="openMobileNavBtn"
+            aria-label="Открыть меню"
+            aria-controls="mobileNavDialog"
+            aria-expanded="false"
+          >
+            <span class="burger-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg">
+        <video
+          id="heroBgVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="assets/hero-tactical.jpg"
+          aria-hidden="true"
+        >
+          <source src="assets/hero-bg.mp4" type="video/mp4" />
+        </video>
+      </div>
+      <div class="hero-laser" aria-hidden="true"></div>
+
+      <div class="hero-main">
+        <div class="container hero-main-container">
+          <div class="hero-content">
+            <div class="hero-kicker">
+              <span>Керчь • ул. Ленина, 37Д</span>
+              <span class="hero-kicker-sep" aria-hidden="true"></span>
+              <span>Арена 180 м²</span>
+            </div>
+
+            <h1 id="hero-title" class="hero-title" tabindex="-1">
+              <span class="split-vr-red">V</span><span class="split-vr-blue">R</span> АРЕНА КЕРЧЬ —<br />
+              ИГРА БЕЗ ПРОВОДОВ И ГРАНИЦ
+            </h1>
+
+            <p class="hero-desc">
+              Крупнейший центр виртуальной реальности в Керчи: командные киберспортивные сражения
+              на арене 180 м² (Warpoint до 10 человек, Warstation до 15 человек), 10 сюжетных VR-квестов,
+              детские миры от 6 лет, аттракцион VR 360 и Lounge-зона для мероприятий.
+            </p>
+
+            <div class="hero-cta">
+              <button
+                type="button"
+                class="btn btn--primary"
+                data-open-booking="Открытая игра (VR-Арена) — 800 ₽"
+              >
+                Забронировать игру
+              </button>
+              <a href="#games" class="btn btn--secondary">Каталог игр</a>
+            </div>
+          </div>
+
+          <button type="button" id="heroMotionToggle" class="hero-motion-btn">Пауза видео</button>
+        </div>
+      </div>
+
+      <div class="hero-bar">
+        <div class="container">
+          <div class="hero-stats" aria-label="Ключевые показатели клуба">
+            <div class="stat-cell">
+              <div class="stat-value stat-value--red">180 м²</div>
+              <div class="stat-label">Площадка свободного шага</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value">2–15 чел</div>
+              <div class="stat-label">Warpoint до 10 • Warstation до 15</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value stat-value--blue">От 6 лет</div>
+              <div class="stat-label">Игры для детей и взрослых</div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-value">С 12:00</div>
+              <div class="stat-label">Работаем без выходных</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 // Zones -->
+    <section id="zones" class="section has-spotlight">
+      <div class="spotlight-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">01 // Форматы клуба</div>
+            <h2 class="section-title">Пять зон в одном пространстве</h2>
+            <p class="section-subtitle">
+              От динамичных командных боёв и 10 сюжетных квестов до аттракциона VR 360
+              и отдельной лаунж-зоны с настольными играми для праздников.
+            </p>
+          </div>
+        </div>
+
+        <div class="zones-grid" data-reveal-stagger>
+          <article class="zone-card zone-card--wide" data-reveal>
+            <div class="zone-bg">
+              <img
+                src="assets/hero-tactical.jpg"
+                alt="Командная игра на VR-арене 180 м² со свободным перемещением"
+                loading="lazy"
+              />
+            </div>
+            <span class="zone-tag">Флагман • 180 м²</span>
+            <div class="zone-body">
+              <h3 class="zone-title">VR-Арена 180 м²</h3>
+              <p class="zone-desc">
+                Свободное перемещение без проводов: бег, укрытия и командные бои на двух
+                платформах — Warpoint (до 10 человек) и Warstation (до 15 человек).
+              </p>
+              <div class="zone-meta">
+                <span class="meta-tag">Warpoint: до 10</span>
+                <span class="meta-tag">Warstation: до 15</span>
+                <span class="meta-tag">От 800 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone-card zone-card--wide zone-card--blue" data-reveal>
+            <div class="zone-bg">
+              <img
+                src="assets/zone-quest-room.jpg"
+                alt="Командный сюжетный VR-квест в Quest Room"
+                loading="lazy"
+              />
+            </div>
+            <span class="zone-tag">Quest Room</span>
+            <div class="zone-body">
+              <h3 class="zone-title">Командные VR-Квесты</h3>
+              <p class="zone-desc">
+                Полное физическое погружение в сюжет: головоломки, поиск улик и командное
+                взаимодействие в 10 разных сценариях.
+              </p>
+              <div class="zone-meta">
+                <span class="meta-tag">2–6 игроков</span>
+                <span class="meta-tag">10 разных квестов</span>
+                <span class="meta-tag">1 000 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone-card zone-card--blue" data-reveal>
+            <div class="zone-bg">
+              <img
+                src="assets/zone-vr-room.jpg"
+                alt="VR ROOM с одиночными и детскими играми"
+                loading="lazy"
+              />
+            </div>
+            <span class="zone-tag">Соло и дети 6+</span>
+            <div class="zone-body">
+              <h3 class="zone-title">VR ROOM</h3>
+              <p class="zone-desc">
+                Одиночные и парные сессии в современных шлемах: детские приключения 6–7+,
+                ритм-аркады, приключения и симуляторы.
+              </p>
+              <div class="zone-meta">
+                <span class="meta-tag">1–4 игрока</span>
+                <span class="meta-tag">800 ₽</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone-card" data-reveal>
+            <div class="zone-bg">
+              <img
+                src="assets/zone-vr-360.jpg"
+                alt="Аттракцион VR 360 с полным вращением в VR АРЕНА Керчь"
+                loading="lazy"
+              />
+            </div>
+            <span class="zone-tag">Экшен-аттракцион</span>
+            <div class="zone-body">
+              <h3 class="zone-title">Аттракцион VR 360</h3>
+              <p class="zone-desc">
+                Динамический аттракцион VR 360 с полным вращением и эффектом свободного полёта
+                для ярких эмоций детей и взрослых.
+              </p>
+              <div class="zone-meta">
+                <span class="meta-tag">VR 360</span>
+                <span class="meta-tag">Полное вращение</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="zone-card" data-reveal>
+            <div class="zone-bg">
+              <img
+                src="assets/lounge-party.jpg"
+                alt="Комфортная Lounge-зона с диванами и настольными играми"
+                loading="lazy"
+              />
+            </div>
+            <span class="zone-tag">Отдых и банкет</span>
+            <div class="zone-body">
+              <h3 class="zone-title">Lounge-зона</h3>
+              <p class="zone-desc">
+                Отдельная зона с мягкими диванами, настольными играми
+                и местом для праздничного стола и торта.
+              </p>
+              <div class="zone-meta">
+                <span class="meta-tag">Настольные игры</span>
+                <span class="meta-tag">Стол для праздника</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tagline Reveal Section -->
+    <section class="section section--surface tagline-section" aria-label="Ключевое преимущество">
+      <div class="container">
+        <div class="tagline-wrap" id="taglineRevealSection">
+          <p class="tagline-eyebrow">Свобода движения</p>
+          <h2 class="tagline-reveal-text">
+            180 м² свободного движения без проводов и ограничений.<br />Собирайте команду до 15 человек и погружайтесь в игру целиком.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 // Games Catalog -->
+    <section id="games" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">02 // Каталог игр</div>
+            <h2 class="section-title">Режимы и локации</h2>
+            <p class="section-subtitle">
+              Выбирайте формат под возраст и состав компании: от первых игр для детей 6–7 лет
+              до командных PvP-турниров и сюжетных VR-квестов.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Фильтр игр по категориям">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Все игры</button>
+            <button type="button" class="filter-btn" data-filter="warpoint" aria-pressed="false">Warpoint</button>
+            <button type="button" class="filter-btn" data-filter="warstation" aria-pressed="false">Warstation</button>
+            <button type="button" class="filter-btn" data-filter="another-world" aria-pressed="false">Другие миры</button>
+            <button type="button" class="filter-btn" data-filter="quest" aria-pressed="false">VR-Квесты</button>
+            <button type="button" class="filter-btn" data-filter="kids" aria-pressed="false">Детские 6+</button>
+          </div>
+        </div>
+
+        <div class="games-grid" id="gamesGrid" data-reveal-stagger>
+          <article class="game-card game-card--featured" data-category="warpoint" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-warpoint-arena.jpg" alt="WARPOINT ARENA — командный VR-шутер на арене 180 м²" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warpoint</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-hit-pill">★ Топ выбор • Хит арены</span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Командный PvP-шутер</div>
+              <h3 class="game-title">WARPOINT ARENA</h3>
+              <p class="game-desc">
+                Аналог Counter-Strike в VR-формате со свободным передвижением по всей арене:
+                команды сражаются друг против друга за очки в каждом раунде.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–10 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--primary btn--sm"
+                  data-game-id="warpoint-arena"
+                  aria-label="Подробнее: WARPOINT ARENA"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="warstation" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-ws-military.jpg" alt="Military — тактический VR-шутер Warstation" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warstation</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Тактический VR-шутер</div>
+              <h3 class="game-title">Military</h3>
+              <p class="game-desc">
+                Гиперреалистичный тактический шутер: 11 локаций и Pro-карты, реалистичная баллистика,
+                9 видов оружия и командные сражения.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ws-military"
+                  aria-label="Подробнее: Military"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-osiris.jpg" alt="VR-квест Глубины Осириса под водой" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Мистика и приключения</div>
+              <h3 class="game-title">Глубины Осириса</h3>
+              <p class="game-desc">
+                Глубоководная команда обнаружила подводный храм Осириса. Решайте головоломки,
+                найдите древний артефакт и вернитесь до окончания кислорода.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="osiris"
+                  aria-label="Подробнее: Глубины Осириса"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-forts.jpg" alt="Шмутер: Форты и другие арены — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">8+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Командный шутер • 8 версий</div>
+              <h3 class="game-title">Шмутер (8 версий)</h3>
+              <p class="game-desc">
+                Красочные командные битвы на 8 локациях: Форты, Небоскрёбы, Осада Острова, Кубики,
+                Космическая Битва 1–2, Вторжение и Анубис.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-forts"
+                  aria-label="Подробнее: Шмутер (8 версий)"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="warstation" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-ws-warspace.jpg" alt="Warspace — командный VR-шутер Warstation" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warstation</span>
+                <span class="badge badge--age">8+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Динамичный PvP-шутер</div>
+              <h3 class="game-title">Warspace</h3>
+              <p class="game-desc">
+                Флагманский шутер Warstation: 17 локаций, 45 персонажей, 40+ видов оружия
+                и безопасный режим для самых маленьких игроков.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ws-warspace"
+                  aria-label="Подробнее: Warspace"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="warstation kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-ws-magicanimals.jpg" alt="Magic Animals — аниме VR-приключение Warstation" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warstation</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Семейное аниме-приключение</div>
+              <h3 class="game-title">Magic Animals</h3>
+              <p class="game-desc">
+                Яркая аниме-вселенная для детей и взрослых: отбивайтесь от врагов, ловите
+                проворных зверят-тануки на 10 живописных картах.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ws-magicanimals"
+                  aria-label="Подробнее: Magic Animals"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="warstation kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-ws-family.jpg" alt="Family — сборник 9 семейных мини-игр Warstation" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warstation</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Семейный сборник • 9 мини-игр</div>
+              <h3 class="game-title">Family — 9 мини-игр</h3>
+              <p class="game-desc">
+                Весёлая таверна, Шляпохват, Металлоискатель, Корабли, Костры шаманов, Химерион,
+                Поиск рун, Бургеры до небес и Спасение дракончиков.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ws-family"
+                  aria-label="Подробнее: Family — 9 мини-игр"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="warstation kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-ws-kids.jpg" alt="Kids — 7 детских VR-мини-игр Warstation" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Warstation</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Детские миры • 7 мини-игр</div>
+              <h3 class="game-title">Kids — 7 мини-игр</h3>
+              <p class="game-desc">
+                Крабовая вечеринка, Охотники за привидениями, Корми дракончиков, Снежная крепость,
+                Поиск в траве, Норы-молотки и Палитра.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 детей</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ws-kids"
+                  aria-label="Подробнее: Kids — 7 мини-игр"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-kernel.jpg" alt="Кернел — гиперреалистичный VR-шутер Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Реалистичный PvP • 6 версий</div>
+              <h3 class="game-title">Кернел (6 версий)</h3>
+              <p class="game-desc">
+                Сражения на 6 тактических картах: Бункер, Вороны, Сны, Святилище,
+                ледокол «Борей» и заброшенная Фабрика.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-kernel"
+                  aria-label="Подробнее: Кернел (6 версий)"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-sanctum.jpg" alt="Расхитители сокровищ — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">10+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">PvE VR-приключение</div>
+              <h3 class="game-title">Расхитители сокровищ</h3>
+              <p class="game-desc">
+                Экспедиция к древнему храму майя в глубине джунглей: обходите ловушки,
+                разгадывайте механизмы и заберите артефакт командой.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-sanctum"
+                  aria-label="Подробнее: Расхитители сокровищ"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-ghost.jpg" alt="Загадочная башня: Охота — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">8+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Мистический PvE-экшен</div>
+              <h3 class="game-title">Загадочная башня: Охота</h3>
+              <p class="game-desc">
+                Команда охотников за привидениями исследует заброшенный особняк и очищает дом
+                от озорных и загадочных призраков.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-ghost"
+                  aria-label="Подробнее: Загадочная башня: Охота"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-colony.jpg" alt="Старбейз: Экспедиция — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">14+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Sci-Fi PvE хоррор</div>
+              <h3 class="game-title">Старбейз: Экспедиция</h3>
+              <p class="game-desc">
+                Ротация колонистов прибывает на исследовательскую станцию далёкой планеты Алекта,
+                но внутри базы команду ждёт космический кошмар.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-colony"
+                  aria-label="Подробнее: Старбейз: Экспедиция"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-safenight.jpg" alt="Ночь Живых Мертвецов — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">14+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Зомби-выживание PvE</div>
+              <h3 class="game-title">Ночь Живых Мертвецов</h3>
+              <p class="game-desc">
+                Постапокалипсис и волны мутировавших зомби. Удерживайте периметр, делитесь
+                патронами и продержитесь всей командой до эвакуации.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-safenight"
+                  aria-label="Подробнее: Ночь Живых Мертвецов"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-dance.jpg" alt="Загадочная башня: Танцы — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Вечеринка и мини-игры • 3 версии</div>
+              <h3 class="game-title">Загадочная башня: Танцы</h3>
+              <p class="game-desc">
+                Танцевальные баттлы с привидениями и ещё две версии серии «Загадочная башня»:
+                весёлая Рыбалка и испытание «Шахтёры».
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-dance"
+                  aria-label="Подробнее: Загадочная башня: Танцы"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-starbase.jpg" alt="Старбейз: Рой — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Космическое PvE-выживание</div>
+              <h3 class="game-title">Старбейз: Рой</h3>
+              <p class="game-desc">
+                Орбитальная платформа окружена роем эволюционировавших внеземных существ.
+                Отбивайте волны и координируйте оборону всей командой.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-starbase"
+                  aria-label="Подробнее: Старбейз: Рой"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-kernel-sp.jpg" alt="Миссия Выжить — Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">14+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Хоррор-шутер PvE</div>
+              <h3 class="game-title">Миссия Выжить</h3>
+              <p class="game-desc">
+                Напряжённое выживание во вселенной KERNEL: жуткие противники, ограниченные
+                ресурсы и сложные тактические задачи под давлением.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-kernel-sp"
+                  aria-label="Подробнее: Миссия Выжить"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-tavern.jpg" alt="Таверна — кулинарная VR-игра Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Детский кооператив</div>
+              <h3 class="game-title">Таверна</h3>
+              <p class="game-desc">
+                Весёлая фэнтези-кухня для детей и семей: готовьте блюда, разливайте напитки
+                и на скорость обслуживайте сказочных гостей.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-tavern"
+                  aria-label="Подробнее: Таверна"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="another-world kids" data-reveal>
+            <div class="game-cover">
+              <img src="assets/game-aw-harvest.jpg" alt="Урожай — детская фермерская VR-игра Другие миры" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Другие миры</span>
+                <span class="badge badge--age">6+</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Детская соревновательная игра</div>
+              <h3 class="game-title">Урожай</h3>
+              <p class="game-desc">
+                Солнечная ферма и добрые питомцы-помощники: соревнуйтесь с друзьями,
+                кто быстрее соберёт спелые ягоды и фрукты в корзинки.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–15 детей</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="aw-harvest"
+                  aria-label="Подробнее: Урожай"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-dragon.jpg" alt="VR-квест Башня дракона в средневековой крепости" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">10+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Фэнтези-квест</div>
+              <h3 class="game-title">Башня дракона</h3>
+              <p class="game-desc">
+                Средневековая крепость полна скрытых механизмов и ловушек. Объединитесь,
+                чтобы разгадать тайны башни и сбежать, пока не стали добычей дракона.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="dragon"
+                  aria-label="Подробнее: Башня дракона"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-ninja.jpg" alt="VR-квест Испытания Ниндзя" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">10+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Семейный экшен-квест</div>
+              <h3 class="game-title">Испытания Ниндзя</h3>
+              <p class="game-desc">
+                Испытания боя, скрытности и духа: осваивайте мечи, сюрикены и древнюю магию,
+                чтобы доказать своё мастерство и пройти финальную схватку.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="ninja"
+                  aria-label="Подробнее: Испытания Ниндзя"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-tiberia.jpg" alt="VR-квест Космическая станция Тиберия" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Sci-Fi квест</div>
+              <h3 class="game-title">Космическая станция «Тиберия»</h3>
+              <p class="game-desc">
+                До столкновения гигантского метеорита с Землёй считанные минуты. Восстановите
+                оборонительную платформу «Тиберия» и запустите системы защиты.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="tiberia"
+                  aria-label="Подробнее: Космическая станция «Тиберия»"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-alien.jpg" alt="VR-квест Инопланетная Инфекция" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Sci-Fi экшен-квест</div>
+              <h3 class="game-title">Инопланетная Инфекция</h3>
+              <p class="game-desc">
+                Спасательная группа отправляется в лес на тревожный сигнал и оказывается в центре
+                внеземного заражения. Найдите источник угрозы и остановите её.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="alien"
+                  aria-label="Подробнее: Инопланетная Инфекция"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-laser.jpg" alt="VR-квест Лазерные Роботы" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">10+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Sci-Fi экшен-квест</div>
+              <h3 class="game-title">Лазерные Роботы</h3>
+              <p class="game-desc">
+                Боевые роботы сбили корабль команды. Отражайте лазерные залпы мечами и щитами,
+                собирайте кристаллы и удерживайте позицию до эвакуации.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="laser"
+                  aria-label="Подробнее: Лазерные Роботы"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-pirates.jpg" alt="VR-квест Пиратская Чума" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Приключенческий квест</div>
+              <h3 class="game-title">Пиратская Чума</h3>
+              <p class="game-desc">
+                Пиратская команда поражена древним проклятием. Исследуйте руины затерянного
+                храма на острове, сражайтесь и разгадывайте загадки, чтобы найти лекарство.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="pirates"
+                  aria-label="Подробнее: Пиратская Чума"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-time.jpg" alt="VR-квест Парадокс путешествий во времени" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">10+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Фантастический квест</div>
+              <h3 class="game-title">Парадокс путешествий во времени</h3>
+              <p class="game-desc">
+                Доктор Хессенберг похитил машину времени и забросил команду в эпоху динозавров.
+                Переживите опасности прошлого, остановите учёного и вернитесь домой.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="time"
+                  aria-label="Подробнее: Парадокс путешествий во времени"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-train.jpg" alt="VR-квест Неуправляемый Поезд" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">12+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Экшен-квест</div>
+              <h3 class="game-title">Неуправляемый Поезд</h3>
+              <p class="game-desc">
+                Захваченный состав несётся на полной скорости. Пробивайтесь через вагоны,
+                отбивайтесь от дронов, разгадайте механизмы и остановите поезд.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="train"
+                  aria-label="Подробнее: Неуправляемый Поезд"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="game-card" data-category="quest" data-reveal>
+            <div class="game-cover">
+              <img src="assets/quest-hospital.jpg" alt="VR-квест Больница Ужасов" loading="lazy" />
+              <div class="game-badges">
+                <span class="badge">Quest Room</span>
+                <span class="badge badge--age">16+</span>
+              </div>
+              <span class="game-trailer-pill" aria-hidden="true">
+                <span class="game-trailer-dot">▶</span> Трейлер
+              </span>
+            </div>
+            <div class="game-body">
+              <div class="game-genre">Хоррор-квест</div>
+              <h3 class="game-title">Больница Ужасов</h3>
+              <p class="game-desc">
+                Напряжённое приключение в заброшенной клинике для старших игроков. Исследуйте
+                тёмные этажи, держитесь вместе и найдите выход из лабиринта комнат.
+              </p>
+              <div class="game-footer">
+                <span class="game-players">2–6 игроков</span>
+                <button
+                  type="button"
+                  class="btn btn--secondary btn--sm"
+                  data-game-id="hospital"
+                  aria-label="Подробнее: Больница Ужасов"
+                >
+                  Подробнее
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="gamesExtraWrap" class="games-extra-wrap" aria-hidden="true">
+          <div class="games-extra-inner">
+            <div class="games-grid games-grid--extra" id="gamesExtraGrid"></div>
+          </div>
+        </div>
+
+        <div id="gamesToggleBar" class="games-toggle-bar" hidden>
+          <span class="games-toggle-line" aria-hidden="true"></span>
+          <button
+            type="button"
+            id="gamesToggleBtn"
+            class="games-toggle-btn"
+            aria-expanded="false"
+            aria-controls="gamesExtraWrap"
+          >
+            <span class="games-toggle-label">Развернуть все игры</span>
+            <span id="gamesToggleCount" class="games-toggle-count">+24</span>
+            <svg
+              class="games-toggle-chevron"
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <span class="games-toggle-line" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 // Pricing -->
+    <section id="pricing" class="section section--surface has-spotlight">
+      <div class="spotlight-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">03 // Тарифы и сертификаты</div>
+            <h2 class="section-title">Прозрачные цены</h2>
+            <p class="section-subtitle">
+              Приходите вдвоём, компанией друзей или проведите праздник в Lounge-зоне.
+            </p>
+          </div>
+        </div>
+
+        <div class="pricing-grid" data-reveal-stagger>
+          <article class="price-card" data-reveal>
+            <div class="price-head">
+              <div class="price-title-row">
+                <h3 class="price-name">Открытая игра</h3>
+              </div>
+              <div class="price-amount">800 ₽</div>
+              <div class="price-note">за игрока • VR-Арена 180 м²</div>
+            </div>
+            <ul class="price-list">
+              <li>Командное сражение на большой арене</li>
+              <li>Беспроводные шлемы нового поколения</li>
+              <li>Инструктаж и сопровождение администратора</li>
+              <li>Удобно прийти вдвоём или небольшой компанией</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--secondary btn--full"
+              data-open-booking="Открытая игра (VR-Арена) — 800 ₽"
+              aria-label="Забронировать: Открытая игра"
+            >
+              Забронировать
+            </button>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <div class="price-head">
+              <div class="price-title-row">
+                <h3 class="price-name">VR ROOM</h3>
+              </div>
+              <div class="price-amount">800 ₽</div>
+              <div class="price-note">за игрока • одиночные и парные игры</div>
+            </div>
+            <ul class="price-list">
+              <li>Каталог игр для взрослых и детей от 6 лет</li>
+              <li>Ритм-аркады, 3D-рисование, приключения и симуляторы</li>
+              <li>Помощь оператора на протяжении всей сессии</li>
+              <li>Отличный старт для первого погружения в VR</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--secondary btn--full"
+              data-open-booking="VR ROOM — 800 ₽"
+              aria-label="Забронировать: VR ROOM"
+            >
+              Забронировать
+            </button>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <div class="price-head">
+              <div class="price-title-row">
+                <h3 class="price-name">Quest Room</h3>
+              </div>
+              <div class="price-amount">1 000 ₽</div>
+              <div class="price-note">за игрока • 10 разных квестов, 2–6 чел</div>
+            </div>
+            <ul class="price-list">
+              <li>10 сюжетных VR-квестов на выбор</li>
+              <li>Команда от 2 до 6 игроков одновременно</li>
+              <li>Глубины Осириса, Башня дракона, Тиберия, Ниндзя и др.</li>
+              <li>Полное сопровождение оператора</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--secondary btn--full"
+              data-open-booking="Quest Room (VR-Квесты, 2–6 чел) — 1 000 ₽"
+              aria-label="Забронировать квест в Quest Room"
+            >
+              Забронировать квест
+            </button>
+          </article>
+
+          <article class="price-card price-card--featured" data-reveal>
+            <div class="price-head">
+              <div class="price-title-row">
+                <h3 class="price-name">Аренда зала / Праздник</h3>
+                <span class="price-ribbon">Хит для праздников</span>
+              </div>
+              <div class="price-amount">8 000 ₽</div>
+              <div class="price-note">праздничный пакет • VR + Lounge-зона</div>
+            </div>
+            <ul class="price-list">
+              <li>Lounge-зона с настольными играми и зоной отдыха</li>
+              <li>Идеально для Дня рождения или корпоратива</li>
+              <li>Можно принести свой торт и угощения</li>
+            </ul>
+            <div class="price-actions">
+              <button
+                type="button"
+                class="btn btn--primary btn--full"
+                data-open-booking="Аренда зала / Корпоратив / День рождения — 8 000 ₽"
+                aria-label="Забронировать зал для праздника"
+              >
+                Забронировать зал
+              </button>
+              <p class="price-footnote">* Закрытие арены лично для вас — цена договорная.</p>
+            </div>
+          </article>
+
+          <article class="price-card" data-reveal>
+            <div class="price-head">
+              <div class="price-title-row">
+                <h3 class="price-name">Подарочный сертификат</h3>
+              </div>
+              <div class="price-amount">От 800 ₽</div>
+              <div class="price-note">номиналом 5 000 ₽ или на любую сумму</div>
+            </div>
+            <ul class="price-list">
+              <li>Сертификат на одиночную игру (VR ROOM / Арена)</li>
+              <li>Сертификат на командные квесты в Quest Room</li>
+              <li>Подарочный сертификат 5 000 ₽ или на любую сумму</li>
+              <li>Быстрое оформление в клубе за 5 минут</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--secondary btn--full"
+              data-open-booking="Подарочный сертификат — 5 000 ₽ или на любую сумму"
+              aria-label="Заказать подарочный сертификат"
+            >
+              Заказать сертификат
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 // Class Promo Banner -->
+    <section id="class-promo" class="section">
+      <div class="container">
+        <div class="promo-banner" data-reveal>
+          <div>
+            <span class="promo-tag">Спецпредложение для школьных классов</span>
+            <h2 class="promo-title">Развлечение всем классом — пицца и чай включены</h2>
+            <p class="promo-desc">
+              Готовый формат для выезда школьным классом или выпускного в Керчи:
+              активная программа по всем локациям и отдых в одном пространстве.
+            </p>
+
+            <div class="promo-options">
+              <div class="promo-box">
+                <strong>16–20 человек</strong>
+                <span>2 часа насыщенной программы</span>
+              </div>
+              <div class="promo-box">
+                <strong>21–30 человек</strong>
+                <span>3 часа насыщенной программы</span>
+              </div>
+            </div>
+
+            <div class="promo-includes">
+              <span class="include-pill">VR 360</span>
+              <span class="include-pill">Командные VR-игры</span>
+              <span class="include-pill">Настольные игры</span>
+              <span class="include-pill">Пицца и чай</span>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn--primary"
+              data-open-booking="Развлечение всем классом — 1 000 ₽ с ребёнка"
+            >
+              Забронировать для класса
+            </button>
+          </div>
+
+          <div class="promo-price-card">
+            <img
+              src="assets/lounge-party.jpg"
+              alt="Lounge-зона с пиццей для школьного класса"
+              loading="lazy"
+            />
+            <div class="promo-price-footer">
+              <div class="promo-big-price">
+                1 000 ₽
+                <small>с ребёнка • всё включено</small>
+              </div>
+              <a href="tel:+79784630523" class="btn btn--secondary btn--sm">Уточнить даты</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 // Events Tabs -->
+    <section id="events" class="section section--surface">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">05 // Праздники под ключ</div>
+            <h2 class="section-title">Мероприятия без лишних хлопот</h2>
+          </div>
+        </div>
+
+        <div class="tabs-nav" role="tablist" aria-label="Форматы мероприятий" data-reveal>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-birthday"
+            aria-selected="true"
+            aria-controls="panel-birthday"
+          >
+            День рождения
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-corporate"
+            aria-selected="false"
+            aria-controls="panel-corporate"
+            tabindex="-1"
+          >
+            Корпоратив и турнир
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            role="tab"
+            id="tab-school"
+            aria-selected="false"
+            aria-controls="panel-school"
+            tabindex="-1"
+          >
+            Школьный класс
+          </button>
+        </div>
+
+        <div id="panel-birthday" class="event-panel" role="tabpanel" aria-labelledby="tab-birthday" data-reveal>
+          <div class="event-media">
+            <img src="assets/lounge-party.jpg" alt="День рождения в VR АРЕНА Керчь" loading="lazy" />
+          </div>
+          <div class="event-content">
+            <h3>День рождения в виртуальной реальности</h3>
+            <p>
+              Не нужно придумывать конкурсы — вся программа уже внутри игры. Гости делятся
+              на команды на арене 180 м², проходят квесты и отдыхают в Lounge-зоне.
+            </p>
+            <ul class="event-bullets">
+              <li>Подходит для детей от 6 лет, подростков и взрослых компаний</li>
+              <li>Lounge-зона с настольными играми и столом под торт</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--primary"
+              data-open-booking="Аренда зала / Корпоратив / День рождения — 8 000 ₽"
+            >
+              Рассчитать День рождения
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-corporate" class="event-panel" role="tabpanel" aria-labelledby="tab-corporate" hidden>
+          <div class="event-media">
+            <img src="assets/hero-tactical.jpg" alt="Корпоративный VR-турнир в Керчи" loading="lazy" />
+          </div>
+          <div class="event-content">
+            <h3>Корпоративы и киберспортивные турниры</h3>
+            <p>
+              Командные VR-сражения и квесты сближают коллег сильнее любого стандартного
+              тимбилдинга. Проведём турнир с живыми эмоциями и зоной отдыха.
+            </p>
+            <ul class="event-bullets">
+              <li>До 15 человек одновременно на арене (Warpoint до 10, Warstation до 15) + 10 VR-квестов</li>
+              <li>Аттракцион VR 360 для разнообразия форматов</li>
+              <li>Удобное пространство для фуршета и общения команды</li>
+            </ul>
+            <p class="event-note">Важно: турниры проводятся только командами по 4 человека.</p>
+            <button
+              type="button"
+              class="btn btn--primary"
+              data-open-booking="Аренда зала / Корпоратив / День рождения — 8 000 ₽"
+            >
+              Забронировать корпоратив
+            </button>
+          </div>
+        </div>
+
+        <div id="panel-school" class="event-panel" role="tabpanel" aria-labelledby="tab-school" hidden>
+          <div class="event-media">
+            <img src="assets/kids-vr.jpg" alt="Выезд школьным классом в VR АРЕНА Керчь" loading="lazy" />
+          </div>
+          <div class="event-content">
+            <h3>Поездка всем классом — всё включено</h3>
+            <p>
+              Дети по очереди проходят все локации клуба: пока одна группа на VR-арене,
+              другие играют в настольные игры или испытывают аттракцион VR 360.
+            </p>
+            <ul class="event-bullets">
+              <li>1 000 ₽ с ребёнка: от 16 до 30 человек в одной программе</li>
+              <li>2 часа (16–20 чел) или 3 часа (21–30 чел)</li>
+              <li>Горячая пицца и чай уже входят в стоимость</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn--blue"
+              data-open-booking="Развлечение всем классом — 1 000 ₽ с ребёнка"
+              aria-label="Забронировать программу для школьного класса"
+            >
+              Забронировать для класса
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 // FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">06 // Ответы на вопросы</div>
+            <h2 class="section-title">Перед первым визитом</h2>
+          </div>
+        </div>
+
+        <div class="faq-list" data-reveal-stagger>
+          <details class="faq-item" open data-reveal>
+            <summary>С какого возраста можно играть?</summary>
+            <div class="faq-answer">
+              У нас есть специальные добрые режимы для самых маленьких гостей от 6–7 лет
+              (дракончики, 3D-рисование, снежки, башни, весёлые крабики). Для арены 180 м²
+              и квестов — программы от 8–12 лет.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Сколько человек может играть одновременно?</summary>
+            <div class="faq-answer">
+              На главной VR-арене свободного перемещения одновременно играют от 2 до 15 человек
+              (Warpoint — до 10, Warstation — до 15). В Quest Room — от 2 до 6 человек
+              (доступно 10 разных квестов). Для больших компаний и классов до 30 человек мы организуем
+              ротацию между ареной, VR 360 и настольными играми.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Можно ли принести свою еду, пиццу или торт на день рождения?</summary>
+            <div class="faq-answer">
+              Да. В нашей Lounge-зоне можно накрыть стол, принести торт и угощения для гостей.
+              А в пакете «Развлечение всем классом» пицца и чай уже включены в стоимость.
+            </div>
+          </details>
+
+          <details class="faq-item" data-reveal>
+            <summary>Нужна ли специальная подготовка или сменная обувь?</summary>
+            <div class="faq-answer">
+              Специальная подготовка не нужна — перед началом администратор проведёт понятный
+              инструктаж за 5 минут. Обувь для игры не нужна: мы её снимаем и играем в носках,
+              поэтому лучше взять с собой сменные носки.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 // Contacts -->
+    <section id="contacts" class="section section--surface has-spotlight">
+      <div class="spotlight-grid" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <div class="section-index">07 // Контакты</div>
+            <h2 class="section-title">Ждём на арене</h2>
+          </div>
+        </div>
+
+        <div class="contacts-grid" data-reveal-stagger>
+          <div class="contact-card" data-reveal>
+            <div class="contact-row">
+              <span class="contact-label">Адрес клуба</span>
+              <span class="contact-value">г. Керчь, ул. Ленина, 37Д</span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Телефон для бронирования</span>
+              <span class="contact-value">
+                <a href="tel:+79784630523">+7 (978) 463-05-23</a>
+              </span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Режим работы</span>
+              <span class="contact-value">Ежедневно с 12:00</span>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-label">Сообщество ВКонтакте</span>
+              <span class="contact-value">
+                <a href="https://vk.com/vrarena_kerch" target="_blank" rel="noopener noreferrer">
+                  vk.com/vrarena_kerch
+                </a>
+              </span>
+            </div>
+
+            <div class="contact-actions">
+              <a href="tel:+79784630523" class="btn btn--primary">
+                Позвонить администратору
+              </a>
+              <a
+                href="https://vk.com/vrarena_kerch"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary"
+              >
+                Написать в ВК
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card" data-reveal>
+            <div class="map-toolbar">
+              <div class="map-pin">
+                <strong>VR АРЕНА Керчь</strong>
+                <span>ул. Ленина, 37Д • Ежедневно с 12:00</span>
+              </div>
+              <div class="map-switch" role="group" aria-label="Режим отображения локации">
+                <button
+                  type="button"
+                  class="map-switch-btn"
+                  data-map-view="map"
+                  aria-pressed="true"
+                >
+                  Яндекс Карта
+                </button>
+                <button
+                  type="button"
+                  class="map-switch-btn"
+                  data-map-view="photo"
+                  aria-pressed="false"
+                >
+                  Фото входа
+                </button>
+              </div>
+            </div>
+
+            <div class="map-stage">
+              <iframe
+                id="yandexMapFrame"
+                class="map-iframe"
+                src="https://yandex.ru/map-widget/v1/?ll=36.472759%2C45.354002&z=17&pt=36.472759%2C45.354002%2Cpm2rdl&l=map"
+                title="VR АРЕНА Керчь на Яндекс Картах — ул. Ленина, 37Д"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <div id="entrancePhotoPane" class="map-photo-pane" hidden>
+                <img
+                  src="assets/entrance-sign.jpg"
+                  alt="Вход и вывеска VR АРЕНА Керчь на ул. Ленина, 37Д"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+
+            <div class="map-bottom">
+              <div>
+                <strong class="map-bottom-title">г. Керчь, ул. Ленина, 37Д</strong>
+                <div class="map-bottom-sub">
+                  Интерактивная Яндекс Карта — приближайте или стройте маршрут
+                </div>
+              </div>
+              <a
+                href="https://yandex.ru/maps/?pt=36.472759,45.354002&z=17&l=map&text=%D0%9A%D0%B5%D1%80%D1%87%D1%8C%2C%20%D1%83%D0%BB.%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%2C%2037%D0%94"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--secondary btn--sm"
+              >
+                Построить маршрут
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="" width="32" height="32" />
+        <span>© <span id="yearNow"></span> VR АРЕНА Керчь • ул. Ленина, 37Д</span>
+      </div>
+      <div class="footer-meta">
+        <span>+7 (978) 463-05-23 • Ежедневно с 12:00</span>
+        <button type="button" class="footer-legal-btn" data-open-dialog="privacyModal">
+          Политика конфиденциальности
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Native Modal: Booking Contacts -->
+  <dialog id="bookingModal" class="modal" closedby="any" aria-labelledby="bookingModalTitle">
+    <div class="modal-header">
+      <h1 id="bookingModalTitle" class="modal-title">Бронирование игры</h1>
+      <button type="button" class="modal-close" data-close-dialog="bookingModal" aria-label="Закрыть окно">
+        ×
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <div id="bookingTopicWrap" class="booking-topic-wrap">
+        <span>Выбранный формат:</span>
+        <strong id="bookingTopic">Открытая игра (VR-Арена) — 800 ₽</strong>
+      </div>
+
+      <p class="booking-intro">
+        Запись на игру и праздники — напрямую через администратора. Выберите удобный способ связи:
+      </p>
+
+      <div class="booking-contacts">
+        <a
+          href="tel:+79784630523"
+          class="booking-contact-card booking-contact-card--phone"
+          autofocus
+        >
+          <div class="booking-contact-info">
+            <span class="booking-contact-label">Позвонить администратору</span>
+            <strong class="booking-contact-value">+7 (978) 463-05-23</strong>
+            <span class="booking-contact-note">Ежедневно с 12:00</span>
+          </div>
+          <span class="booking-contact-action">Позвонить</span>
+        </a>
+
+        <a
+          href="https://vk.com/vrarena_kerch"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="booking-contact-card booking-contact-card--vk"
+        >
+          <div class="booking-contact-info">
+            <span class="booking-contact-label">Написать нам в ВК</span>
+            <strong class="booking-contact-value">vk.com/vrarena_kerch</strong>
+            <span class="booking-contact-note">Быстрый ответ в сообщениях сообщества</span>
+          </div>
+          <span class="booking-contact-action">Открыть ВК</span>
+        </a>
+      </div>
+
+      <p class="booking-address">г. Керчь, ул. Ленина, 37Д</p>
+    </div>
+  </dialog>
+
+  <!-- Native Modal: Game Details -->
+  <dialog id="gameModal" class="modal" closedby="any" aria-labelledby="gameModalTitle">
+    <div class="modal-header">
+      <h1 id="gameModalTitle" class="modal-title">Название игры</h1>
+      <button type="button" class="modal-close" data-close-dialog="gameModal" aria-label="Закрыть окно" autofocus>
+        ×
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <div class="game-modal-media" id="gameModalMedia">
+        <img id="gameModalImg" class="game-modal-img" src="" alt="" />
+        <video
+          id="gameModalVideo"
+          class="game-modal-video"
+          controls
+          playsinline
+          preload="none"
+          hidden
+        ></video>
+        <button
+          type="button"
+          id="gameModalPlayBtn"
+          class="game-modal-play"
+          aria-label="Смотреть видео-трейлер"
+          hidden
+        >
+          <span class="game-modal-play-icon" aria-hidden="true">▶</span>
+          <span class="game-modal-play-label">Смотреть трейлер</span>
+        </button>
+      </div>
+      <div id="gameModalMeta" class="game-modal-meta"></div>
+      <p id="gameModalDesc" class="game-modal-desc"></p>
+      <ul id="gameModalFeatures" class="event-bullets game-modal-features"></ul>
+      <button type="button" class="btn btn--primary btn--full" id="gameModalBookBtn">
+        Забронировать этот режим
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Native Modal: Privacy Policy -->
+  <dialog id="privacyModal" class="modal" closedby="any" aria-labelledby="privacyModalTitle">
+    <div class="modal-header">
+      <h1 id="privacyModalTitle" class="modal-title">Политика конфиденциальности</h1>
+      <button type="button" class="modal-close" data-close-dialog="privacyModal" aria-label="Закрыть окно" autofocus>
+        ×
+      </button>
+    </div>
+
+    <div class="modal-body">
+      <p class="privacy-copy">
+        Сайт VR АРЕНА Керчь (г. Керчь, ул. Ленина, 37Д) не собирает персональные данные через онлайн-формы.
+      </p>
+      <p class="privacy-copy">
+        Бронирование игр, квестов и праздников осуществляется напрямую по телефону +7 (978) 463-05-23
+        (ежедневно с 12:00) или в сообщениях сообщества vk.com/vrarena_kerch.
+      </p>
+      <button type="button" class="btn btn--secondary btn--full" data-close-dialog="privacyModal">
+        Понятно
+      </button>
+    </div>
+  </dialog>
+
+  <!-- Native Modal: Mobile Navigation Drawer -->
+  <dialog id="mobileNavDialog" class="mobile-nav" closedby="any" aria-labelledby="mobileNavTitle">
+    <div class="mobile-nav-header">
+      <h1 id="mobileNavTitle" class="mobile-nav-title">
+        <span class="split-vr-red">V</span><span class="split-vr-blue">R</span> Арена Керчь
+      </h1>
+      <button type="button" class="modal-close" data-close-dialog="mobileNavDialog" aria-label="Закрыть меню" autofocus>
+        ×
+      </button>
+    </div>
+
+    <nav class="mobile-nav-links" aria-label="Мобильная">
+      <a href="#zones" data-mobile-link>Зоны и форматы</a>
+      <a href="#games" data-mobile-link>Каталог игр</a>
+      <a href="#pricing" data-mobile-link>Тарифы и цены</a>
+      <a href="#class-promo" data-mobile-link>Акция для классов</a>
+      <a href="#events" data-mobile-link>Праздники под ключ</a>
+      <a href="#contacts" data-mobile-link>Контакты</a>
+    </nav>
+
+    <div class="mobile-nav-footer">
+      <a href="tel:+79784630523" class="btn btn--secondary btn--full">+7 (978) 463-05-23</a>
+      <button
+        type="button"
+        class="btn btn--primary btn--full"
+        data-open-booking="Открытая игра (VR-Арена) — 800 ₽"
+        aria-label="Забронировать игру из мобильного меню"
+      >
+        Забронировать
+      </button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
