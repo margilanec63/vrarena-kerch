@@ -547,6 +547,36 @@ function initHeroVideo() {
   }
 }
 
+function initContactsVideo() {
+  const section = document.getElementById('contacts');
+  const video = document.getElementById('contactsBgVideo');
+  if (!section || !video) return;
+
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (prefersReduced) {
+    video.pause();
+    return;
+  }
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            video.play().catch(() => {});
+          } else {
+            video.pause();
+          }
+        }
+      },
+      { rootMargin: '250px 0px', threshold: 0 }
+    );
+    observer.observe(section);
+  } else {
+    video.play().catch(() => {});
+  }
+}
+
 function initSpotlightGrids() {
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -581,6 +611,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   initHeroVideo();
+  initContactsVideo();
   initSpotlightGrids();
   initScrollReveals();
   initTaglineReveal();

@@ -1702,6 +1702,52 @@ li,
 }
 
 /* Contacts */
+.contacts-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.contacts-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.contacts-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.72;
+  transform-origin: center;
+}
+
+.contacts-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, rgba(8, 8, 10, 0.92) 0%, rgba(8, 8, 10, 0.48) 38%, rgba(8, 8, 10, 0.56) 72%, rgba(8, 8, 10, 0.94) 100%),
+    radial-gradient(circle at 50% 45%, rgba(229, 25, 45, 0.08) 0%, transparent 65%);
+}
+
+.contacts-section .spotlight-grid {
+  z-index: 1;
+}
+
+.contacts-section > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.contacts-section .contact-card,
+.contacts-section .map-card {
+  background: rgba(14, 14, 19, 0.86);
+  backdrop-filter: blur(10px);
+}
+
 .contacts-grid {
   display: grid;
   grid-template-columns: 0.95fr 1.05fr;
