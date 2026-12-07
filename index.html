@@ -359,6 +359,7 @@
             <button type="button" class="filter-btn" data-filter="another-world" aria-pressed="false">Другие миры</button>
             <button type="button" class="filter-btn" data-filter="quest" aria-pressed="false">VR-Квесты</button>
             <button type="button" class="filter-btn" data-filter="kids" aria-pressed="false">Детские 6+</button>
+            <button type="button" class="filter-btn" data-filter="steam" aria-pressed="false">Одиночные VR Steam</button>
           </div>
         </div>
 
@@ -1152,6 +1153,794 @@
             </svg>
           </button>
           <span class="games-toggle-line" aria-hidden="true"></span>
+        </div>
+
+        <div id="steamLibraryPanel" class="steam-panel" hidden>
+          <div class="steam-hero">
+            <div class="steam-hero-media">
+              <img
+                src="assets/zone-vr-room.jpg"
+                alt="Одиночные VR-игры Steam в зоне VR ROOM — VR АРЕНА Керчь"
+                loading="lazy"
+              />
+            </div>
+            <div class="steam-hero-body">
+              <span class="badge">VR ROOM • 800 ₽ за игрока</span>
+              <h3 class="steam-hero-title">Библиотека Steam VR — 78 игр</h3>
+              <p class="steam-hero-desc">
+                Огромный каталог одиночных и парных VR-игр в зоне VR ROOM: от Half-Life: Alyx
+                и Beat Saber до симуляторов, хорроров и детских миров. Оператор поможет выбрать игру
+                и подскажет управление.
+              </p>
+              <button
+                type="button"
+                class="btn btn--primary btn--sm"
+                data-open-booking="VR ROOM (Steam VR) — 800 ₽"
+              >
+                Забронировать VR ROOM
+              </button>
+            </div>
+          </div>
+
+          <div class="steam-controls">
+            <div class="steam-search-row">
+              <label for="steamSearchInput" class="visually-hidden">Поиск игры в Steam VR</label>
+              <input
+                type="search"
+                id="steamSearchInput"
+                class="steam-search"
+                placeholder="Найти игру: Beat Saber, Alyx, Job Simulator..."
+                autocomplete="off"
+              />
+              <span id="steamMatchCount" class="steam-count">Показано: 78 из 78</span>
+            </div>
+
+            <div class="steam-genres" role="group" aria-label="Жанры Steam VR">
+              <button type="button" class="steam-genre-btn" data-steam-genre="all" aria-pressed="true">Все (78)</button>
+              <button type="button" class="steam-genre-btn" data-steam-genre="action" aria-pressed="false">Шутеры и экшен (27)</button>
+              <button type="button" class="steam-genre-btn" data-steam-genre="horror" aria-pressed="false">Хоррор (7)</button>
+              <button type="button" class="steam-genre-btn" data-steam-genre="sport" aria-pressed="false">Ритм и драйв (12)</button>
+              <button type="button" class="steam-genre-btn" data-steam-genre="fun" aria-pressed="false">Симуляторы и веселье (15)</button>
+              <button type="button" class="steam-genre-btn" data-steam-genre="worlds" aria-pressed="false">Приключения и миры (17)</button>
+            </div>
+          </div>
+
+          <div id="steamGamesList" class="steam-grid">
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Half-Life: Alyx">
+              <div class="steam-card-cover">
+                <img src="assets/steam/half-life-alyx.jpg" alt="Half-Life: Alyx" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Half-Life: Alyx</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Сюжетный VR-блокбастер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Beat Saber">
+              <div class="steam-card-cover">
+                <img src="assets/steam/beat-saber.jpg" alt="Beat Saber" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Beat Saber</strong>
+                <span class="steam-item-sub">Ритм и драйв • Мировой хит со световыми мечами</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="SUPERHOT VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/superhot-vr.jpg" alt="SUPERHOT VR" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">SUPERHOT VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Тактический экшен со временем</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Job Simulator">
+              <div class="steam-card-cover">
+                <img src="assets/steam/job-simulator.jpg" alt="Job Simulator" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Job Simulator</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Культовая комедия про работу</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Vacation Simulator">
+              <div class="steam-card-cover">
+                <img src="assets/steam/vacation-simulator.jpg" alt="Vacation Simulator" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Vacation Simulator</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Весёлый симулятор отпуска</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="The Walking Dead: Saints &amp; Sinners">
+              <div class="steam-card-cover">
+                <img src="assets/steam/the-walking-dead-saints-and-sinners.jpg" alt="The Walking Dead: Saints &amp; Sinners" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">The Walking Dead: Saints &amp; Sinners</strong>
+                <span class="steam-item-sub">Хоррор • Выживание в зомби-апокалипсисе</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Pavlov VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/pavlov-vr.jpg" alt="Pavlov VR" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Pavlov VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Командный VR-шутер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Blade &amp; Sorcery">
+              <div class="steam-card-cover">
+                <img src="assets/steam/blade-and-sorcery.jpg" alt="Blade &amp; Sorcery" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Blade &amp; Sorcery</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Фэнтези-бои на мечах</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="BONEWORKS">
+              <div class="steam-card-cover">
+                <img src="assets/steam/boneworks.jpg" alt="BONEWORKS" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">BONEWORKS</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Физический VR-экшен</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Arizona Sunshine 2">
+              <div class="steam-card-cover">
+                <img src="assets/steam/arizona-sunshine-2.jpg" alt="Arizona Sunshine 2" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Arizona Sunshine 2</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Зомби-экшен на прохождение</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Phasmophobia Resonance">
+              <div class="steam-card-cover">
+                <img src="assets/steam/phasmophobia.jpg" alt="Phasmophobia" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Phasmophobia</strong>
+                <span class="steam-item-sub">Хоррор • Охота на призраков и расследование</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Five Nights at Freddy's: Help Wanted Fraddy">
+              <div class="steam-card-cover">
+                <img src="assets/steam/five-nights-at-freddy-s-help-wanted.jpg" alt="Five Nights at Freddy's: Help Wanted" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Five Nights at Freddy's: Help Wanted</strong>
+                <span class="steam-item-sub">Хоррор • Хоррор с аниматрониками</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Pistol Whip">
+              <div class="steam-card-cover">
+                <img src="assets/steam/pistol-whip.jpg" alt="Pistol Whip" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Pistol Whip</strong>
+                <span class="steam-item-sub">Ритм и драйв • Ритм-шутер под драйвовую музыку</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Creed: Rise to Glory">
+              <div class="steam-card-cover">
+                <img src="assets/steam/creed-rise-to-glory.jpg" alt="Creed: Rise to Glory" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Creed: Rise to Glory</strong>
+                <span class="steam-item-sub">Ритм и драйв • Реалистичный VR-бокс на ринге</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Richie's Plank Experience">
+              <div class="steam-card-cover">
+                <img src="assets/steam/richie-s-plank-experience.jpg" alt="Richie's Plank Experience" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Richie's Plank Experience</strong>
+                <span class="steam-item-sub">Хоррор • Высотная доска над мегаполисом</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="I Am Cat">
+              <div class="steam-card-cover">
+                <img src="assets/steam/i-am-cat.jpg" alt="I Am Cat" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">I Am Cat</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Хулиганим в роли милого кота</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Angry Birds VR: Isle of Pigs">
+              <div class="steam-card-cover">
+                <img src="assets/steam/angry-birds-vr-isle-of-pigs.jpg" alt="Angry Birds VR: Isle of Pigs" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Angry Birds VR: Isle of Pigs</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Стрельба по свинкам из рогатки</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Tilt Brush by Google">
+              <div class="steam-card-cover">
+                <img src="assets/steam/tilt-brush-by-google.jpg" alt="Tilt Brush by Google" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Tilt Brush by Google</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Рисование в 3D</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="No Man's Sky">
+              <div class="steam-card-cover">
+                <img src="assets/steam/no-man-s-sky.jpg" alt="No Man's Sky" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">No Man's Sky</strong>
+                <span class="steam-item-sub">Приключения и миры • Бесконечная галактика</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Kayak VR: Mirage">
+              <div class="steam-card-cover">
+                <img src="assets/steam/kayak-vr-mirage.jpg" alt="Kayak VR: Mirage" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Kayak VR: Mirage</strong>
+                <span class="steam-item-sub">Приключения и миры • Фотореалистичный заплыв на каяке</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="theBlu The Blu">
+              <div class="steam-card-cover">
+                <img src="assets/steam/theblu.jpg" alt="theBlu" loading="lazy" decoding="async">
+                <span class="steam-hit">Хит</span>
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">theBlu</strong>
+                <span class="steam-item-sub">Приключения и миры • Погружение на дно океана</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Contractors">
+              <div class="steam-card-cover">
+                <img src="assets/steam/contractors.jpg" alt="Contractors" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Contractors</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Тактический военный шутер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Onward">
+              <div class="steam-card-cover">
+                <img src="assets/steam/onward.jpg" alt="Onward" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Onward</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Хардкорный военный симулятор</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="GORN">
+              <div class="steam-card-cover">
+                <img src="assets/steam/gorn.jpg" alt="GORN" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">GORN</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Арена гладиаторов</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="PAYDAY 2 Pay day 2">
+              <div class="steam-card-cover">
+                <img src="assets/steam/payday-2.jpg" alt="PAYDAY 2" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">PAYDAY 2</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Кооперативные ограбления</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Raw Data">
+              <div class="steam-card-cover">
+                <img src="assets/steam/raw-data.jpg" alt="Raw Data" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Raw Data</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Киберпанк-шутер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Space Pirate Trainer">
+              <div class="steam-card-cover">
+                <img src="assets/steam/space-pirate-trainer.jpg" alt="Space Pirate Trainer" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Space Pirate Trainer</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Аркадный тир с бластерами</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Elven Assassin">
+              <div class="steam-card-cover">
+                <img src="assets/steam/elven-assassin.jpg" alt="Elven Assassin" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Elven Assassin</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Оборона замка из лука</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="QuiVR Vanguard">
+              <div class="steam-card-cover">
+                <img src="assets/steam/quivr-vanguard.jpg" alt="QuiVR Vanguard" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">QuiVR Vanguard</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Фэнтези-стрельба из лука</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Sairento VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/sairento-vr.jpg" alt="Sairento VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Sairento VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Экшен кибер-ниндзя</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Serious Sam VR: The Last Hope">
+              <div class="steam-card-cover">
+                <img src="assets/steam/serious-sam-vr-the-last-hope.jpg" alt="Serious Sam VR: The Last Hope" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Serious Sam VR: The Last Hope</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Ураганный шутер по волнам</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Serious Sam VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/serious-sam-vr.jpg" alt="Serious Sam VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Serious Sam VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Классический экшен в VR</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Roboquest VR Robo ques">
+              <div class="steam-card-cover">
+                <img src="assets/steam/roboquest-vr.jpg" alt="Roboquest VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Roboquest VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Динамичный робо-шутер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Budget Cuts">
+              <div class="steam-card-cover">
+                <img src="assets/steam/budget-cuts.jpg" alt="Budget Cuts" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Budget Cuts</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Стелс-экшен против роботов</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Skyfront VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/skyfront-vr.jpg" alt="Skyfront VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Skyfront VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Шутер на джетпаках</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Tower Tag">
+              <div class="steam-card-cover">
+                <img src="assets/steam/tower-tag.jpg" alt="Tower Tag" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Tower Tag</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Кибер-лазертаг</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Eternity Warriors VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/eternity-warriors-vr.jpg" alt="Eternity Warriors VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Eternity Warriors VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Слэшер против демонов</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Furious Seas">
+              <div class="steam-card-cover">
+                <img src="assets/steam/furious-seas.jpg" alt="Furious Seas" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Furious Seas</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Морские пиратские сражения</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Cowbots and Aliens">
+              <div class="steam-card-cover">
+                <img src="assets/steam/cowbots-and-aliens.jpg" alt="Cowbots and Aliens" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Cowbots and Aliens</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Весёлые дуэли Дикого Запада</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Naked Sun VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/naked-sun-vr.jpg" alt="Naked Sun VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Naked Sun VR</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Рельсовый sci-fi шутер</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Half-Life 2">
+              <div class="steam-card-cover">
+                <img src="assets/steam/half-life-2.jpg" alt="Half-Life 2" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Half-Life 2</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Культовый шутер Valve</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="action" data-steam-title="Half-Life: Counter-Strike">
+              <div class="steam-card-cover">
+                <img src="assets/steam/half-life-counter-strike.jpg" alt="Half-Life: Counter-Strike" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Half-Life: Counter-Strike</strong>
+                <span class="steam-item-sub">Шутеры и экшен • Классика CS</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Don't Knock Twice">
+              <div class="steam-card-cover">
+                <img src="assets/steam/don-t-knock-twice.jpg" alt="Don't Knock Twice" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Don't Knock Twice</strong>
+                <span class="steam-item-sub">Хоррор • Мистический хоррор</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Propagation VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/propagation-vr.jpg" alt="Propagation VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Propagation VR</strong>
+                <span class="steam-item-sub">Хоррор • Выживание против волн зомби</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="horror" data-steam-title="Requisition VR">
+              <div class="steam-card-cover">
+                <img src="assets/steam/requisition-vr.jpg" alt="Requisition VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Requisition VR</strong>
+                <span class="steam-item-sub">Хоррор • Крафт оружия против зомби</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Ragnarock">
+              <div class="steam-card-cover">
+                <img src="assets/steam/ragnarock.jpg" alt="Ragnarock" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Ragnarock</strong>
+                <span class="steam-item-sub">Ритм и драйв • Барабаны на драккаре викингов</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Blaston">
+              <div class="steam-card-cover">
+                <img src="assets/steam/blaston.jpg" alt="Blaston" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Blaston</strong>
+                <span class="steam-item-sub">Ритм и драйв • Быстрые дуэли с уклонениями</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Dash Dash World">
+              <div class="steam-card-cover">
+                <img src="assets/steam/dash-dash-world.jpg" alt="Dash Dash World" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Dash Dash World</strong>
+                <span class="steam-item-sub">Ритм и драйв • Аркадные VR-гонки</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Sprint Vector">
+              <div class="steam-card-cover">
+                <img src="assets/steam/sprint-vector.jpg" alt="Sprint Vector" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Sprint Vector</strong>
+                <span class="steam-item-sub">Ритм и драйв • Скоростной паркур-забег</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="RUSH">
+              <div class="steam-card-cover">
+                <img src="assets/steam/rush.jpg" alt="RUSH" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">RUSH</strong>
+                <span class="steam-item-sub">Ритм и драйв • Полёты в вингсьюте</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="TO THE TOP">
+              <div class="steam-card-cover">
+                <img src="assets/steam/to-the-top.jpg" alt="TO THE TOP" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">TO THE TOP</strong>
+                <span class="steam-item-sub">Ритм и драйв • VR-паркур и скалолазание</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Fancy Skiing">
+              <div class="steam-card-cover">
+                <img src="assets/steam/fancy-skiing.jpg" alt="Fancy Skiing" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Fancy Skiing</strong>
+                <span class="steam-item-sub">Ритм и драйв • Скоростной спуск на лыжах</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="Epic Roller Coasters">
+              <div class="steam-card-cover">
+                <img src="assets/steam/epic-roller-coasters.jpg" alt="Epic Roller Coasters" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Epic Roller Coasters</strong>
+                <span class="steam-item-sub">Ритм и драйв • Американские горки в VR</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="sport" data-steam-title="RollerCoaster VR Universe Rollercoaster VR univers">
+              <div class="steam-card-cover">
+                <img src="assets/steam/rollercoaster-vr-universe.jpg" alt="RollerCoaster VR Universe" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">RollerCoaster VR Universe</strong>
+                <span class="steam-item-sub">Ритм и драйв • Фантастические аттракционы</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Cook-Out: A Sandwich Tale">
+              <div class="steam-card-cover">
+                <img src="assets/steam/cook-out-a-sandwich-tale.jpg" alt="Cook-Out: A Sandwich Tale" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Cook-Out: A Sandwich Tale</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Сказочная кухня</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="I Expect You To Die">
+              <div class="steam-card-cover">
+                <img src="assets/steam/i-expect-you-to-die.jpg" alt="I Expect You To Die" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">I Expect You To Die</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Шпионские головоломки</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="The Lab">
+              <div class="steam-card-cover">
+                <img src="assets/steam/the-lab.jpg" alt="The Lab" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">The Lab</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Сборник мини-игр Valve</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Loco Dojo">
+              <div class="steam-card-cover">
+                <img src="assets/steam/loco-dojo.jpg" alt="Loco Dojo" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Loco Dojo</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Весёлые мини-испытания</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Eggs Catcher VR Яйцеловка">
+              <div class="steam-card-cover">
+                <img src="assets/steam/eggs-catcher-vr-yaytselovka-vr.jpg" alt="Eggs Catcher VR (Яйцеловка VR)" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Eggs Catcher VR (Яйцеловка VR)</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Классика на реакцию</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Santa Simulator">
+              <div class="steam-card-cover">
+                <img src="assets/steam/santa-simulator.jpg" alt="Santa Simulator" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Santa Simulator</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Новогодняя доставка</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Catch &amp; Release Catch release">
+              <div class="steam-card-cover">
+                <img src="assets/steam/catch-and-release.jpg" alt="Catch &amp; Release" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Catch &amp; Release</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Рыбалка на озере</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Ultimate Booster New Height">
+              <div class="steam-card-cover">
+                <img src="assets/steam/ultimate-booster-new-height.jpg" alt="Ultimate Booster New Height" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Ultimate Booster New Height</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Высотные качели</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Игра ремесел">
+              <div class="steam-card-cover">
+                <img src="assets/steam/igra-remesel.jpg" alt="Игра ремесел" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Игра ремесел</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Симулятор ремёсел</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="fun" data-steam-title="Wall Town Wonders">
+              <div class="steam-card-cover">
+                <img src="assets/steam/wall-town-wonders.jpg" alt="Wall Town Wonders" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Wall Town Wonders</strong>
+                <span class="steam-item-sub">Симуляторы и веселье • Городок на стене</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Digital Combat Simulator DCS">
+              <div class="steam-card-cover">
+                <img src="assets/steam/digital-combat-simulator-dcs.jpg" alt="Digital Combat Simulator (DCS)" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Digital Combat Simulator (DCS)</strong>
+                <span class="steam-item-sub">Приключения и миры • Авиасимулятор истребителя</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Aircar Air car">
+              <div class="steam-card-cover">
+                <img src="assets/steam/aircar.jpg" alt="Aircar" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Aircar</strong>
+                <span class="steam-item-sub">Приключения и миры • Полёт над кибергородом</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Deisim">
+              <div class="steam-card-cover">
+                <img src="assets/steam/deisim.jpg" alt="Deisim" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Deisim</strong>
+                <span class="steam-item-sub">Приключения и миры • Создание своего мира</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Vanishing Realms: Rite of Steel">
+              <div class="steam-card-cover">
+                <img src="assets/steam/vanishing-realms-rite-of-steel.jpg" alt="Vanishing Realms: Rite of Steel" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Vanishing Realms: Rite of Steel</strong>
+                <span class="steam-item-sub">Приключения и миры • Фэнтези-RPG</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Star Wars: Droid Repair Bay">
+              <div class="steam-card-cover">
+                <img src="assets/steam/star-wars-droid-repair-bay.jpg" alt="Star Wars: Droid Repair Bay" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Star Wars: Droid Repair Bay</strong>
+                <span class="steam-item-sub">Приключения и миры • Вселенная Звёздных войн</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Summer Funland">
+              <div class="steam-card-cover">
+                <img src="assets/steam/summer-funland.jpg" alt="Summer Funland" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Summer Funland</strong>
+                <span class="steam-item-sub">Приключения и миры • Парк аттракционов</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Museum of Other Realities">
+              <div class="steam-card-cover">
+                <img src="assets/steam/museum-of-other-realities.jpg" alt="Museum of Other Realities" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Museum of Other Realities</strong>
+                <span class="steam-item-sub">Приключения и миры • Музей 3D-искусства</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Nature Treks VR Nature Yreks">
+              <div class="steam-card-cover">
+                <img src="assets/steam/nature-treks-vr.jpg" alt="Nature Treks VR" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Nature Treks VR</strong>
+                <span class="steam-item-sub">Приключения и миры • Релакс на природе</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Realm Craft">
+              <div class="steam-card-cover">
+                <img src="assets/steam/realm-craft.jpg" alt="Realm Craft" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Realm Craft</strong>
+                <span class="steam-item-sub">Приключения и миры • Кубическая песочница</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="VOX">
+              <div class="steam-card-cover">
+                <img src="assets/steam/vox.jpg" alt="VOX" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">VOX</strong>
+                <span class="steam-item-sub">Приключения и миры • Боевые роботы-мехи</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Ворота Куликова поля">
+              <div class="steam-card-cover">
+                <img src="assets/steam/vorota-kulikova-polya.jpg" alt="Ворота Куликова поля" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Ворота Куликова поля</strong>
+                <span class="steam-item-sub">Приключения и миры • Исторический VR</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Heroes of Might &amp; Magic: Olden Era">
+              <div class="steam-card-cover">
+                <img src="assets/steam/heroes-of-might-and-magic-olden-era.jpg" alt="Heroes of Might &amp; Magic: Olden Era" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Heroes of Might &amp; Magic: Olden Era</strong>
+                <span class="steam-item-sub">Приключения и миры • Стратегия в библиотеке</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="Counter-Strike: Condition Zero">
+              <div class="steam-card-cover">
+                <img src="assets/steam/counter-strike-condition-zero.jpg" alt="Counter-Strike: Condition Zero" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">Counter-Strike: Condition Zero</strong>
+                <span class="steam-item-sub">Приключения и миры • Классика в библиотеке</span>
+              </div>
+            </div>
+            <div class="steam-item" data-steam-genre="worlds" data-steam-title="VRChat">
+              <div class="steam-card-cover">
+                <img src="assets/steam/vrchat.jpg" alt="VRChat" loading="lazy" decoding="async">
+              </div>
+              <div class="steam-card-body">
+                <strong class="steam-item-title">VRChat</strong>
+                <span class="steam-item-sub">Приключения и миры • Социальные миры</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="steamMoreBar" class="steam-more-bar">
+            <button type="button" id="steamMoreBtn" class="btn btn-outline games-toggle-btn" aria-expanded="false">
+              <span class="steam-more-label">Показать все игры Steam VR</span>
+              <span id="steamMoreCount" class="games-toggle-count">+66</span>
+            </button>
+          </div>
+
+          <p id="steamEmpty" class="steam-empty" hidden>
+            По вашему запросу ничего не найдено — уточните наличие игры у администратора по телефону +7 (978) 463-05-23.
+          </p>
         </div>
       </div>
     </section>

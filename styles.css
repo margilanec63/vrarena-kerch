@@ -1245,6 +1245,246 @@ li,
   font-variant-numeric: tabular-nums;
 }
 
+.games-grid[hidden],
+.games-extra-wrap[hidden],
+.steam-panel[hidden],
+.steam-more-bar[hidden],
+.steam-empty[hidden],
+.steam-item[hidden] {
+  display: none !important;
+}
+
+/* Steam VR Library Panel */
+.steam-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.steam-hero {
+  display: grid;
+  grid-template-columns: 0.95fr 1.25fr;
+  gap: 24px;
+  align-items: center;
+  padding: 22px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--blue);
+  border-radius: var(--radius-sm);
+}
+
+.steam-hero-media {
+  border-radius: var(--radius-xs);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+}
+
+.steam-hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.steam-hero-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.steam-hero-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(18px, 2.2vw, 24px);
+  text-transform: uppercase;
+}
+
+.steam-hero-desc {
+  margin: 0 0 4px;
+  color: var(--text-soft);
+  font-size: 14.5px;
+}
+
+.steam-controls {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+}
+
+.steam-search-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.steam-search {
+  flex: 1 1 260px;
+  min-width: 0;
+  padding: 11px 14px;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-xs);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  transition: border-color var(--dur-color) var(--ease-base);
+}
+
+.steam-search::placeholder {
+  color: var(--text-muted);
+}
+
+.steam-search:focus {
+  outline: none;
+  border-color: var(--red);
+}
+
+.steam-count {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  font-variant-numeric: tabular-nums;
+}
+
+.steam-genres {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.steam-genre-btn {
+  padding: 7px 12px;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--text-soft);
+  font-family: var(--font-display);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition:
+    background-color var(--dur-color) var(--ease-base),
+    border-color var(--dur-color) var(--ease-base),
+    color var(--dur-color) var(--ease-base);
+}
+
+.steam-genre-btn:hover {
+  border-color: var(--text);
+  color: var(--text);
+}
+
+.steam-genre-btn[aria-pressed='true'] {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #ffffff;
+}
+
+.steam-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.steam-item {
+  overflow: hidden;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  display: flex;
+  flex-direction: column;
+  transition:
+    border-color var(--dur-color) var(--ease-base),
+    background-color var(--dur-color) var(--ease-base),
+    transform 0.25s var(--ease-base);
+}
+
+.steam-item:hover {
+  border-color: var(--blue);
+  background: var(--bg-hover);
+  transform: translateY(-2px);
+}
+
+.steam-card-cover {
+  position: relative;
+  aspect-ratio: 460 / 215;
+  overflow: hidden;
+  background: #0c0d12;
+  border-bottom: 1px solid var(--line);
+}
+
+.steam-card-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s var(--ease-base);
+}
+
+.steam-item:hover .steam-card-cover img {
+  transform: scale(1.03);
+}
+
+.steam-card-body {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.steam-item-title {
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.25;
+}
+
+.steam-hit {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  padding: 3px 8px;
+  background: var(--red);
+  color: #ffffff;
+  border-radius: 3px;
+  font-family: var(--font-display);
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+}
+
+.steam-item-sub {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.steam-more-bar {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+}
+
+.steam-empty {
+  margin: 0;
+  padding: 22px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text-soft);
+  text-align: center;
+}
+
 .games-toggle-count[hidden] {
   display: none;
 }
@@ -2888,7 +3128,8 @@ dialog.mobile-nav::backdrop {
     min-height: 320px;
   }
 
-  .games-grid {
+  .games-grid,
+  .steam-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -2900,7 +3141,8 @@ dialog.mobile-nav::backdrop {
   .event-panel,
   .contacts-grid,
   .page-hero-grid,
-  .lounge-split {
+  .lounge-split,
+  .steam-hero {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -2978,6 +3220,7 @@ dialog.mobile-nav::backdrop {
 
   .zones-grid,
   .games-grid,
+  .steam-grid,
   .pricing-grid,
   .promo-options,
   .steps-grid,

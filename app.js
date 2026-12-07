@@ -669,16 +669,135 @@ document.addEventListener('DOMContentLoaded', () => {
   const gamesToggleBtn = document.getElementById('gamesToggleBtn');
   const gamesToggleLabel = gamesToggleBtn?.querySelector('.games-toggle-label');
   const gamesToggleCount = document.getElementById('gamesToggleCount');
+  const STEAM_VISIBLE_LIMIT = 12;
+  const steamLibraryPanel = document.getElementById('steamLibraryPanel');
+  const steamSearchInput = document.getElementById('steamSearchInput');
+  const steamMatchCount = document.getElementById('steamMatchCount');
+  const steamEmpty = document.getElementById('steamEmpty');
+  const steamMoreBar = document.getElementById('steamMoreBar');
+  const steamMoreBtn = document.getElementById('steamMoreBtn');
+  const steamMoreLabel = steamMoreBtn?.querySelector('.steam-more-label');
+  const steamMoreCount = document.getElementById('steamMoreCount');
+  const steamGenreButtons = document.querySelectorAll('[data-steam-genre]');
+  const steamItems = steamLibraryPanel
+    ? Array.from(steamLibraryPanel.querySelectorAll('.steam-item'))
+    : [];
   const filterButtons = document.querySelectorAll('.filter-btn');
   const allGameCards = gamesGrid ? Array.from(gamesGrid.querySelectorAll('.game-card')) : [];
 
   let activeCategory = 'all';
   let isCatalogExpanded = false;
+  let activeSteamGenre = 'all';
+  let isSteamExpanded = false;
+
+  const filterSteamLibrary = () => {
+    if (!steamLibraryPanel) return;
+    const query = (steamSearchInput?.value || '').trim().toLowerCase();
+    const isDefaultAllView = activeSteamGenre === 'all' && !query;
+    let matchedCount = 0;
+    let visibleCount = 0;
+
+    for (const item of steamItems) {
+      const genre = item.getAttribute('data-steam-genre') || '';
+      const searchText = (
+        (item.getAttribute('data-steam-title') || '') +
+        ' ' +
+        (item.textContent || '')
+      ).toLowerCase();
+      const matchesGenre = activeSteamGenre === 'all' || genre === activeSteamGenre;
+      const matchesQuery = !query || searchText.includes(query);
+      const matched = matchesGenre && matchesQuery;
+
+      if (matched) matchedCount++;
+
+      const withinLimit = !isDefaultAllView || isSteamExpanded || matchedCount <= STEAM_VISIBLE_LIMIT;
+      const show = matched && withinLimit;
+      item.hidden = !show;
+      if (show) visibleCount++;
+    }
+
+    if (steamMatchCount) {
+      steamMatchCount.textContent = `Показано: ${visibleCount} из ${steamItems.length}`;
+    }
+    if (steamEmpty) {
+      steamEmpty.hidden = matchedCount > 0;
+    }
+
+    if (steamMoreBar && steamMoreBtn) {
+      const hasOverflow = isDefaultAllView && matchedCount > STEAM_VISIBLE_LIMIT;
+      steamMoreBar.hidden = !hasOverflow;
+      if (hasOverflow) {
+        const remaining = matchedCount - STEAM_VISIBLE_LIMIT;
+        steamMoreBtn.setAttribute('aria-expanded', String(isSteamExpanded));
+        if (steamMoreLabel) {
+          steamMoreLabel.textContent = isSteamExpanded
+            ? 'Свернуть список Steam VR'
+            : 'Показать все игры Steam VR';
+        }
+        if (steamMoreCount) {
+          steamMoreCount.textContent = isSteamExpanded ? `−${remaining}` : `+${remaining}`;
+        }
+      }
+    }
+  };
+
+  steamSearchInput?.addEventListener('input', () => {
+    isSteamExpanded = false;
+    filterSteamLibrary();
+  });
+
+  steamMoreBtn?.addEventListener('click', () => {
+    isSteamExpanded = !isSteamExpanded;
+    filterSteamLibrary();
+    if (!isSteamExpanded && steamLibraryPanel) {
+      const top = steamLibraryPanel.getBoundingClientRect().top + window.scrollY - 120;
+      if (top < window.scrollY) {
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+    }
+  });
+
+  for (const genreBtn of steamGenreButtons) {
+    genreBtn.addEventListener('click', () => {
+      activeSteamGenre = genreBtn.getAttribute('data-steam-genre') || 'all';
+      isSteamExpanded = false;
+      for (const b of steamGenreButtons) {
+        b.setAttribute('aria-pressed', String(b === genreBtn));
+      }
+      filterSteamLibrary();
+    });
+  }
+
+  for (const btn of filterButtons) {
+    btn.addEventListener('click', () => {
+      if (btn.getAttribute('data-filter') === 'steam') {
+        isSteamExpanded = false;
+      }
+    });
+  }
 
   const renderCatalog = (category, expanded) => {
     if (!gamesGrid || !gamesExtraGrid || !gamesExtraWrap || !gamesToggleBar || !gamesToggleBtn) {
       return;
     }
+
+    if (category === 'steam' && steamLibraryPanel) {
+      gamesGrid.hidden = true;
+      gamesExtraWrap.hidden = true;
+      gamesExtraWrap.classList.remove('is-open');
+      gamesExtraWrap.setAttribute('aria-hidden', 'true');
+      gamesExtraWrap.inert = true;
+      gamesToggleBar.hidden = true;
+      steamLibraryPanel.hidden = false;
+      filterSteamLibrary();
+      return;
+    }
+
+    if (steamLibraryPanel) {
+      steamLibraryPanel.hidden = true;
+    }
+    gamesGrid.hidden = false;
+    gamesExtraWrap.hidden = false;
 
     const matching = [];
     const nonMatching = [];
